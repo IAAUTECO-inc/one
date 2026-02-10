@@ -76,7 +76,7 @@
     "@mui/x-data-grid": "5.0.1",
     "@reduxjs/toolkit": "1.7.1",
     "atob": "2.1.2",
-    "axios": "0.25.0",
+    "axios": "1.13.5",
     "babel-loader": "8.2.1",
     "babel-plugin-module-resolver": "4.0.0",
     "btoa": "1.2.1",
